@@ -1,0 +1,14 @@
+{
+  "name": "framer-agency-theme",
+  "version": "1.0.0",
+  "description": "A bold, kinetic React + Framer Motion theme for digital agency sites: dark hero, magnetic CTAs, marquee ticker, work grid, and motion presets.",
+  "main": "src/index.js",
+  "type": "module",
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0",
+    "framer-motion": ">=10.0.0"
+  },
+  "keywords": ["framer-motion", "react", "theme", "digital-agency", "design-system"],
+  "license": "MIT"
+}
